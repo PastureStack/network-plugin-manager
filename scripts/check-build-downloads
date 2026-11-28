@@ -58,4 +58,4 @@ require_fixed .github/workflows/supply-chain.yml 'binary-security.json' binary_s
 require_fixed .github/workflows/supply-chain.yml 'image-security.json' image_scan
 require_fixed .github/workflows/supply-chain.yml 'image.cdx.json' image_sbom
 
-printf 'NETWORK_PLUGIN_MANAGER_POLICY_OK language_floor=1.26.0 toolchain=1.27.3 modules=1 docker_sdk=moby-v29 cni=1.3 runtime_docker_cli=0 custom_builder=0 scans=source,binary,image\n'
+printf 'NETWORK_PLUGIN_MANAGER_POLICY_OK language_floor=1.26.0 toolchain=1.27.4 modules=1 docker_sdk=moby-v29 cni=1.3 runtime_docker_cli=0 custom_builder=0 scans=source,binary,image\n'
