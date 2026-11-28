@@ -1,7 +1,7 @@
 .RECIPEPREFIX := >
 TARGETS := $(shell ls scripts)
 
-DAPPER_IMAGE ?= pasturestack-network-plugin-manager-dapper:go1.27.3
+DAPPER_IMAGE ?= pasturestack-network-plugin-manager-dapper:go1.27.4
 DAPPER_HOST_ARCH ?= amd64
 DAPPER_SOURCE ?= /go/src/github.com/PastureStack/network-plugin-manager
 
