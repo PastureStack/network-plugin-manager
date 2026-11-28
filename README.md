@@ -10,7 +10,7 @@ PastureStack is an independent community effort to preserve, audit, and moderniz
 
 ## Runtime image
 
-Current source targets `v0.8.25`; only tags listed as published GitHub releases
+Current source targets `v0.8.26`; only tags listed as published GitHub releases
 are installable. A source target is not publication or real-host acceptance.
 This update repairs CNI provider handoff during retained old/new driver
 overlap: only metadata-authorized local drivers with a running Docker process
